@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="cf93f085-8619-4125-8b37-b44dc77e3d46" name="Apache-XAMPP" url="http://localhost/">
+        <fileTransfer mountedRoot="C:\xampp\htdocs\Prueba-de-server-XAMPP" accessType="MOUNT" port="0" />
+      </webServer>
+    </option>
+  </component>
+</project>

@@ -1,0 +1,56 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+
+
+header{
+    text-align: center;
+    padding: 2em;
+    font-size: 1.5em;
+    border-bottom: 2px solid black;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 80vh;
+    padding-top: 2em;
+}
+
+
+main nav{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+main nav div{
+    display: flex;
+    width: 75%;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+#container_iframe{
+    width: 50%;
+    height: 100%;
+    padding-top: 5%;
+}
+
+main section{
+    width: 33%;
+    background: #bbb8b8;
+    padding: 1em;
+    margin-top: 10%;
+}
+
+main section h1{
+    font-size: 2.3em;
+    text-align: center;
+    padding: 0.5em 0;
+}
